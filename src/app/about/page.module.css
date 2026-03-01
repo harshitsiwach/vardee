@@ -1,0 +1,226 @@
+/* ===== ABOUT PAGE ===== */
+
+.pageHeader {
+    padding: var(--space-4xl) 0 var(--space-2xl);
+    text-align: center;
+    background: linear-gradient(180deg, var(--color-cream-warm) 0%, var(--color-cream) 100%);
+}
+
+.pageHeader h1 {
+    color: var(--color-forest-dark);
+    margin: var(--space-sm) 0 var(--space-md);
+}
+
+/* Section Header */
+.sectionHeader {
+    text-align: center;
+    margin-bottom: var(--space-3xl);
+}
+
+.sectionHeader .label {
+    display: block;
+    margin-bottom: var(--space-sm);
+}
+
+.sectionHeader h2 {
+    color: var(--color-forest-dark);
+}
+
+/* Story Section */
+.storySection {
+    background: var(--color-white);
+}
+
+.storyGrid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-3xl);
+    align-items: center;
+}
+
+.storyImage {
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+}
+
+.storyImagePlaceholder {
+    aspect-ratio: 3/4;
+    background: linear-gradient(145deg, var(--color-forest), var(--color-forest-light));
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-md);
+    color: var(--color-white);
+    border-radius: var(--radius-xl);
+}
+
+.storyImagePlaceholder span {
+    font-size: 4rem;
+}
+
+.storyImagePlaceholder p {
+    font-size: 0.9rem;
+    opacity: 0.7;
+    font-weight: 500;
+}
+
+.storyText {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.storyText p {
+    color: var(--color-gray);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+/* Values */
+.valuesSection {
+    background: var(--color-cream);
+}
+
+.valuesGrid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+}
+
+.valueCard {
+    padding: var(--space-xl);
+    border-radius: var(--radius-lg);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-lighter);
+    transition: all 0.3s var(--ease-out);
+}
+
+.valueCard:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-md);
+}
+
+.valueIcon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: var(--space-md);
+}
+
+.valueCard h3 {
+    color: var(--color-forest-dark);
+    margin-bottom: var(--space-sm);
+}
+
+.valueCard p {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+/* Timeline */
+.timelineSection {
+    background: var(--color-white);
+}
+
+.timeline {
+    max-width: 600px;
+    margin: 0 auto;
+    position: relative;
+    padding-left: var(--space-2xl);
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 11px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--color-amber), var(--color-forest));
+}
+
+.timelineItem {
+    position: relative;
+    padding-bottom: var(--space-2xl);
+}
+
+.timelineItem:last-child {
+    padding-bottom: 0;
+}
+
+.timelineDot {
+    position: absolute;
+    left: calc(-1 * var(--space-2xl) + 4px);
+    top: 4px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: var(--color-amber);
+    border: 3px solid var(--color-cream);
+    box-shadow: 0 0 0 2px var(--color-amber);
+}
+
+.timelineContent {
+    background: var(--color-cream);
+    padding: var(--space-lg);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-lighter);
+}
+
+.timelineYear {
+    font-family: var(--font-display);
+    font-size: 1.1rem;
+    color: var(--color-forest);
+    display: block;
+    margin-bottom: var(--space-xs);
+}
+
+.timelineContent p {
+    color: var(--color-gray);
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Quote */
+.quoteSection {
+    background: linear-gradient(145deg, var(--color-forest), var(--color-forest-dark));
+}
+
+.quote {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.quote p {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 3vw, 2rem);
+    color: var(--color-white);
+    line-height: 1.5;
+    font-style: italic;
+    margin-bottom: var(--space-lg);
+}
+
+.quote cite {
+    font-style: normal;
+    color: var(--color-amber-glow);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .storyGrid {
+        grid-template-columns: 1fr;
+        gap: var(--space-xl);
+    }
+
+    .storyImagePlaceholder {
+        aspect-ratio: 16/9;
+    }
+
+    .valuesGrid {
+        grid-template-columns: 1fr;
+    }
+}
